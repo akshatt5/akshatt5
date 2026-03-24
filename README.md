@@ -1,10 +1,23 @@
-# Hey, I'm Akshat 👋  
-🎓 BBA Graduate | 📊 Aspiring Data Analyst  
-🚀 Passionate about Data, SQL & Business Insights  
+# Hi 👋 I'm Akshat  
+
+🎯 Aspiring Data Analyst | SQL • Python • Power BI • Excel  
+📊 Passionate about transforming raw data into meaningful insights  
+
+---
 
 ![Typing](https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=25&center=true&vCenter=true&width=500&lines=Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Building+Projects)
 
 ---
+
+## About Me
+
+- Aspiring Data Analyst with hands-on experience through projects  
+- Skilled in data cleaning, analysis, and basic visualization  
+- Interested in business analytics, KPIs, and data-driven decision making  
+- Continuously building projects to improve practical analytics skills and solve real-world problems  
+
+---
+
 
 ## 💻 Tech Stack
 
