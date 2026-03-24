@@ -54,5 +54,5 @@ Entry-level Data Analyst or Internship opportunities where I can apply analytica
 
 ## 🌐 Connect With Me
 
-- LinkedIn: (your link)
+- LinkedIn: www.linkedin.com/in/akshat-mandhaniya
 - Email: akshattmaheshwari5@gmail.com
